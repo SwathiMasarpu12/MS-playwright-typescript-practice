@@ -1,0 +1,4 @@
+function login(username:string,pwd:string)
+{
+    
+}
